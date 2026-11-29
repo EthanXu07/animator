@@ -12,4 +12,4 @@ A browser app where small Gleam-style programs draw animated pictures. This repo
 - **Motion:** `Spin`, `Swing`, `Drift`, and `Pulse` keep shapes moving after they're drawn. Motions nest, so `Spin(Spin(moon, planet, 360), sun, 30)` is a moon orbiting an orbiting planet.
 - **Math:** `sin`, `cos`, `sqrt`, `min`, `max`, and `range` for an integer-only language.
 
-Try the **helicopter** example (a helicopter flying a figure-eight over a night city, with spinning rotors and a sweeping searchlight) and **clockwork** (meshing gears, a pendulum, and epicycles). The Shape slider changes each drawing, and the Speed slider can pause or reverse it.
+Try the **helicopter** example (a helicopter flying a figure-eight over a night city, with spinning rotors and a sweeping searchlight) **clockwork** (meshing gears, a pendulum, and epicycles), and **carnival** (a Ferris wheel whose gondolas stay upright, a swinging pirate ship, fireworks, and floating balloons). The Shape slider changes each drawing, and the Speed slider can pause or reverse it.
